@@ -4,4 +4,4 @@
 
 **Play songs**
 
-It's important to mentioned that the previous concepts are not considered Data Structures but that's the way we had to work in the project to accomplish it successfully.
+It's important to mentioned that the previous explained concepts are not considered Data Structures but that's the way we had to work in the project to accomplish it successfully.
