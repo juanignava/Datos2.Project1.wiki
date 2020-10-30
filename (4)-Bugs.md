@@ -1,1 +1,1 @@
-dhfdfgh
+One problem that we found was that the QMediaPlayer library on Linux doesn't work pretty well when another application is using the computer audio. So, sometimes our project gets stuck due to this situation but we developed this section and it works correctly.
