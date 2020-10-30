@@ -4,4 +4,4 @@
 
 **Play songs** We implemented this by loading the downloaded dataset and importing QMediaPlayer library to play, pause, go forward and go backwards the different tracks.
 
-It's important to mentioned that the previous explained concepts are not considered Data Structures but that's the way we had to work in the project to accomplish it successfully.
+**Note** It's important to mentioned that the previous explained concepts are not considered Data Structures but that's the way we had to work in the project to accomplish it successfully.
